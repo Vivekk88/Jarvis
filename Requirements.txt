@@ -1,0 +1,17 @@
+python-dotenv #env vale file me jo bhi passwords api hoga un sabko load karega and allow karega to use
+groq #llm vagera se interact krne me help karta hai like groq ai
+AppOpener # ye tera app vagera kholne ke kaam aata hai 
+pywhatkit #whatsapp automation , youtube search google search ye sara kaam krne me help krta hai 
+bs4 # websites se data extract krna and usko use krna
+pillow # image ko resize krna extract krnaa ya image processing ko easy krna
+rich # rich text formatting aur progress bars ke liye
+requests # HTTP requests bhejne ke liye
+keyboard # keyboard events ko handle karne ke liye
+cohere # natural language processing ke liye
+googlesearch-python # google search results ko scrape karne ke liye
+selenium # web automation ke liye
+mtranslate # translation ke liye
+pygame # game development ke liye
+edge-tts # text-to-speech ke liye
+PyQt5 # GUI development ke liye
+webdriver-manager  # selenium webdriver ko manage karne ke liye
